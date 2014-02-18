@@ -15,6 +15,8 @@ The benchmark was invoked with `-J-Djruby.jit.threshold=10 -J-Djruby.jit.max=-1`
 
 Results were collected as gnuplot graphs and the 90th percentile of requests charted as boxplots to illustrate their standard maxima, minima, average, and outliers.
 
+These results were performed against a local server. A proper benchmark would test against remote servers, but it's somewhat rude to go download several GB of data every time one wants to test a code change. :)
+
 ## Synchronous, Uncompressed
 ### Synchronous download of 500 1kb uncompressed files
 ![Synchronous download of 500 1kb uncompressed files](//i.imgur.com/b9vx9l8.jpg)
