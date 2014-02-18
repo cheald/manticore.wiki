@@ -19,66 +19,43 @@ These results were performed against a local server. A proper benchmark would te
 
 The local server was nginx with uncompressed and pre-compressed files served via the gzip_static module. ulimits were relaxed to ensure that there would be no concurrency issues. The tests were run on an AWS EC2 c3.xlarge.
 
-## Synchronous, Uncompressed
-### Synchronous download of 500 1kb uncompressed files
-![Synchronous download of 500 1kb uncompressed files](//i.imgur.com/b9vx9l8.jpg)
-
-### Synchronous download of 500 10kb uncompressed files
-![Synchronous download of 500 10kb uncompressed files](//i.imgur.com/6OhNXCr.jpg)
-
-### Synchronous download of 500 100kb uncompressed files
-![Synchronous download of 500 100kb uncompressed files](//i.imgur.com/HV8qkkd.jpg)
-
-### Synchronous download of 100 1000kb uncompressed files
-![Synchronous download of 100 1000kb uncompressed files](//i.imgur.com/Z7SbGmC.jpg)
-
-### Synchronous download of 100 10000kb uncompressed files
-![Synchronous download of 100 10000kb uncompressed files](//i.imgur.com/3JeEcqP.jpg)
-
-## Synchronous, Compressed
-### Synchronous download of 500 1kb gzipped files
-![Synchronous download of 500 1kb gzipped files](//i.imgur.com/2KI0zBa.jpg)
-
-### Synchronous download of 500 10kb gzipped files
-![Synchronous download of 500 10kb gzipped files](//i.imgur.com/IKqUbU1.jpg)
-
-### Synchronous download of 500 100kb gzipped files
-![Synchronous download of 500 100kb gzipped files](//i.imgur.com/tPr5P35.jpg)
-
-### Synchronous download of 100 1000kb gzipped files
-![Synchronous download of 100 1000kb gzipped files](//i.imgur.com/sITPdPr.jpg)
-
-### Synchronous download of 100 10000kb gzipped files
-![Synchronous download of 100 10000kb gzipped files](//i.imgur.com/8lXuOzU.jpg)
-
-## Parallel, Uncompressed
-### Parallel download of 500 1kb uncompressed files
-![Parallel download of 500 1kb uncompressed files](//i.imgur.com/PGezOof.jpg)
-
-### Parallel download of 500 10kb uncompressed files
-![Parallel download of 500 10kb uncompressed files](//i.imgur.com/vhkIjT5.jpg)
-
-### Parallel download of 500 100kb uncompressed files
-![Parallel download of 500 100kb uncompressed files](//i.imgur.com/38aWQkr.jpg)
-
-### Parallel download of 100 1000kb uncompressed files
-![Parallel download of 100 1000kb uncompressed files](//i.imgur.com/ZQ7Jyc3.jpg)
-
-### Parallel download of 100 10000kb uncompressed files
-![Parallel download of 100 10000kb uncompressed files](//i.imgur.com/uw3SbWp.jpg)
-
-## Parallel, Compressed
-### Parallel download of 500 1kb gzipped files
-![Parallel download of 500 1kb gzipped files](//i.imgur.com/BmmjHOt.jpg)
-
-### Parallel download of 500 10kb gzipped files
-![Parallel download of 500 10kb gzipped files](//i.imgur.com/73hXHZb.jpg)
-
-### Parallel download of 500 100kb gzipped files
-![Parallel download of 500 100kb gzipped files](//i.imgur.com/moucJyR.jpg)
-
-### Parallel download of 100 1000kb gzipped files
-![Parallel download of 100 1000kb gzipped files](//i.imgur.com/8E8QMgC.jpg)
-
-### Parallel download of 100 10000kb gzipped files
-![Parallel download of 100 10000kb gzipped files](//i.imgur.com/p2gWmxk.jpg)
+***
+![](//i.imgur.com/yLqCCt0.png)
+***
+![](//i.imgur.com/ujivcn6.png)
+***
+![](//i.imgur.com/e16SECF.png)
+***
+![](//i.imgur.com/h88eOkg.png)
+***
+![](//i.imgur.com/u2mY13G.png)
+***
+![](//i.imgur.com/mMH2G5k.png)
+***
+![](//i.imgur.com/75wly3C.png)
+***
+![](//i.imgur.com/BIyB6dU.png)
+***
+![](//i.imgur.com/u6qp9vD.png)
+***
+![](//i.imgur.com/HPYfm6D.png)
+***
+![](//i.imgur.com/EGoeW43.png)
+***
+![](//i.imgur.com/sPfkjoe.png)
+***
+![](//i.imgur.com/RzuAXXj.png)
+***
+![](//i.imgur.com/HQlrsUr.png)
+***
+![](//i.imgur.com/X2QAjlf.png)
+***
+![](//i.imgur.com/c2N5SMD.png)
+***
+![](//i.imgur.com/K8aMKLu.png)
+***
+![](//i.imgur.com/IfYcVWI.png)
+***
+![](//i.imgur.com/K1JYAYh.png)
+***
+![](//i.imgur.com/s3v2Rzp.png)
