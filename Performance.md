@@ -15,6 +15,7 @@ The benchmark was invoked with `-J-Djruby.jit.threshold=10 -J-Djruby.jit.max=-1`
 
 Results were collected as gnuplot graphs and the 90th percentile of requests charted as boxplots to illustrate their standard maxima, minima, average, and outliers.
 
+## Synchronous, Uncompressed
 ### Synchronous download of 500 1kb uncompressed files
 ![Synchronous download of 500 1kb uncompressed files](//i.imgur.com/b9vx9l8.jpg)
 
@@ -30,6 +31,7 @@ Results were collected as gnuplot graphs and the 90th percentile of requests cha
 ### Synchronous download of 100 10000kb uncompressed files
 ![Synchronous download of 100 10000kb uncompressed files](//i.imgur.com/3JeEcqP.jpg)
 
+## Synchronous, Compressed
 ### Synchronous download of 500 1kb gzipped files
 ![Synchronous download of 500 1kb gzipped files](//i.imgur.com/2KI0zBa.jpg)
 
@@ -45,6 +47,7 @@ Results were collected as gnuplot graphs and the 90th percentile of requests cha
 ### Synchronous download of 100 10000kb gzipped files
 ![Synchronous download of 100 10000kb gzipped files](//i.imgur.com/8lXuOzU.jpg)
 
+## Parallel, Uncompressed
 ### Parallel download of 500 1kb uncompressed files
 ![Parallel download of 500 1kb uncompressed files](//i.imgur.com/PGezOof.jpg)
 
@@ -60,6 +63,7 @@ Results were collected as gnuplot graphs and the 90th percentile of requests cha
 ### Parallel download of 100 10000kb uncompressed files
 ![Parallel download of 100 10000kb uncompressed files](//i.imgur.com/uw3SbWp.jpg)
 
+## Parallel, Compressed
 ### Parallel download of 500 1kb gzipped files
 ![Parallel download of 500 1kb gzipped files](//i.imgur.com/BmmjHOt.jpg)
 
