@@ -1,1 +1,1 @@
-Welcome to the manticore wiki!
+* [Manticore Benchmarks](https://github.com/cheald/manticore/wiki/Performance)
