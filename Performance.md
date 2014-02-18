@@ -20,7 +20,7 @@ These results were performed against a local server. A proper benchmark would te
 The local server was nginx with uncompressed and pre-compressed files served via the gzip_static module. ulimits were relaxed to ensure that there would be no concurrency issues. The tests were run on an AWS EC2 c3.xlarge.
 
 ***
-|                                     | ms     |
+|                                     | seconds|
 |-------------------------------------|--------|
 | RestClient: sync (small)            | 1.444  |
 | HTTParty: sync (small)              | 0.958  |
