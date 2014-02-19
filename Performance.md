@@ -20,134 +20,180 @@ These results were performed against a local server. A proper benchmark would te
 The local server was nginx with uncompressed and pre-compressed files served via the gzip_static module. ulimits were relaxed to ensure that there would be no concurrency issues. The tests were run on an AWS EC2 c3.xlarge.
 
 ***
-|                                     | seconds|
-|-------------------------------------|--------|
-| RestClient: sync (small)            | 1.444  |
-| HTTParty: sync (small)              | 0.958  |
-| Typhoeus: sync (small)              | 0.869  |
-| HTTPClient: sync (small)            | 0.976  |
-| Manticore: sync (small)             | 0.66   |
-|                                     |        |
-| RestClient: sync (medium)           | 0.883  |
-| HTTParty: sync (medium)             | 0.575  |
-| Typhoeus: sync (medium)             | 0.521  |
-| HTTPClient: sync (medium)           | 0.743  |
-| Manticore: sync (medium)            | 0.443  |
-|                                     |        |
-| RestClient: sync (large)            | 1.014  |
-| HTTParty: sync (large)              | 0.76   |
-| Typhoeus: sync (large)              | 0.563  |
-| HTTPClient: sync (large)            | 1.09   |
-| Manticore: sync (large)             | 0.463  |
-|                                     |        |
-| RestClient: sync (very large)       | 0.861  |
-| HTTParty: sync (very large)         | 0.466  |
-| Typhoeus: sync (very large)         | 0.358  |
-| HTTPClient: sync (very large)       | 0.704  |
-| Manticore: sync (very large)        | 0.215  |
-|                                     |        |
-| RestClient: sync (x large)          | 7.841  |
-| HTTParty: sync (x large)            | 2.799  |
-| Typhoeus: sync (x large)            | 2.603  |
-| HTTPClient: sync (x large)          | 4.676  |
-| Manticore: sync (x large)           | 1.925  |
-|                                     |        |
-| RestClient: gzip (small)            | 0.615  |
-| HTTParty: gzip (small)              | 0.596  |
-| Typhoeus: gzip (small)              | 0.366  |
-| HTTPClient: gzip (small)            | 0.65   |
-| Manticore: gzip (small)             | 0.355  |
-|                                     |        |
-| RestClient: gzip (medium)           | 0.637  |
-| HTTParty: gzip (medium)             | 0.645  |
-| Typhoeus: gzip (medium)             | 0.378  |
-| HTTPClient: gzip (medium)           | 0.595  |
-| Manticore: gzip (medium)            | 0.33   |
-|                                     |        |
-| RestClient: gzip (large)            | 0.966  |
-| HTTParty: gzip (large)              | 0.95   |
-| Typhoeus: gzip (large)              | 0.563  |
-| HTTPClient: gzip (large)            | 0.929  |
-| Manticore: gzip (large)             | 0.495  |
-|                                     |        |
-| RestClient: gzip (very large)       | 0.856  |
-| HTTParty: gzip (very large)         | 0.855  |
-| Typhoeus: gzip (very large)         | 0.503  |
-| HTTPClient: gzip (very large)       | 0.875  |
-| Manticore: gzip (very large)        | 0.433  |
-|                                     |        |
-| RestClient: gzip (x large)          | 8.161  |
-| HTTParty: gzip (x large)            | 7.947  |
-| Typhoeus: gzip (x large)            | 4.358  |
-| HTTPClient: gzip (x large)          | 8.195  |
-| Manticore: gzip (x large)           | 4.256  |
-|                                     |        |
-| Typhoeus: async plain (small)       | 4.017  |
-| Manticore: async plain (small)      | 1.69   |
-|                                     |        |
-| Typhoeus: async plain (medium)      | 3.774  |
-| Manticore: async plain (medium)     | 1.403  |
-|                                     |        |
-| Typhoeus: async plain (large)       | 4.62   |
-| Manticore: async plain (large)      | 2.046  |
-|                                     |        |
-| Typhoeus: async plain (very large)  | 3.079  |
-| Manticore: async plain (very large) | 0.768  |
-|                                     |        |
-| Typhoeus: async plain (x large)     | 34.609 |
-| Manticore: async plain (x large)    | 15.652 |
-|                                     |        |
-| Typhoeus: async gzip (small)        | 3.382  |
-| Manticore: async gzip (small)       | 0.839  |
-|                                     |        |
-| Typhoeus: async gzip (medium)       | 3.513  |
-| Manticore: async gzip (medium)      | 0.918  |
-|                                     |        |
-| Typhoeus: async gzip (large)        | 4.889  |
-| Manticore: async gzip (large)       | 1.429  |
-|                                     |        |
-| Typhoeus: async gzip (very large)   | 4.176  |
-| Manticore: async gzip (very large)  | 1.451  |
-|                                     |        |
-| Typhoeus: async gzip (x large)      | 47.373 |
-| Manticore: async gzip (x large)     | 22.613 |
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | async_gzip (large)       | 1.558           |
+| Typhoeus   | async_gzip (large)       | 4.928           |
+| Framework  | Test                     | Speed (seconds) |
+| Manticore  | async_gzip (medium)      | 0.902           |
+| Typhoeus   | async_gzip (medium)      | 3.525           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | async_gzip (small)       | 0.943           |
+| Typhoeus   | async_gzip (small)       | 3.463           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | async_gzip (very_large)  | 1.38            |
+| Typhoeus   | async_gzip (very_large)  | 4.316           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | async_gzip (x_large)     | 23.181          |
+| Typhoeus   | async_gzip (x_large)     | 47.685          |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | async_plain (large)      | 2.072           |
+| Typhoeus   | async_plain (large)      | 8.371           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | async_plain (medium)     | 1.548           |
+| Typhoeus   | async_plain (medium)     | 4.086           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | async_plain (small)      | 1.595           |
+| Typhoeus   | async_plain (small)      | 3.903           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | async_plain (very_large) | 0.771           |
+| Typhoeus   | async_plain (very_large) | 10.025          |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | async_plain (x_large     | 17.95           |
+| Typhoeus   | async_plain (x_large     | 35.971          |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | gzip (large)             | 0.5             |
+| Typhoeus   | gzip (large)             | 0.581           |
+| HTTPClient | gzip (large)             | 0.907           |
+| RestClient | gzip (large)             | 0.932           |
+| HTTParty   | gzip (large)             | 0.939           |
+| Excon      | gzip (large)             | 1.762           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | gzip (medium)            | 0.293           |
+| Typhoeus   | gzip (medium)            | 0.354           |
+| HTTPClient | gzip (medium)            | 0.584           |
+| HTTParty   | gzip (medium)            | 0.586           |
+| RestClient | gzip (medium)            | 0.586           |
+| Excon      | gzip (medium)            | 1.407           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | gzip (small)             | 0.287           |
+| Typhoeus   | gzip (small)             | 0.344           |
+| HTTParty   | gzip (small)             | 0.54            |
+| RestClient | gzip (small)             | 0.573           |
+| HTTPClient | gzip (small)             | 0.573           |
+| Excon      | gzip (small)             | 1.362           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | gzip (very_large)        | 0.434           |
+| Typhoeus   | gzip (very_large)        | 0.525           |
+| HTTParty   | gzip (very_large)        | 0.832           |
+| RestClient | gzip (very_large)        | 0.839           |
+| HTTPClient | gzip (very_large)        | 0.851           |
+| Excon      | gzip (very_large)        | 0.995           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | gzip (x_large)           | 4.327           |
+| Typhoeus   | gzip (x_large)           | 4.465           |
+| RestClient | gzip (x_large)           | 7.779           |
+| HTTParty   | gzip (x_large)           | 7.787           |
+| Excon      | gzip (x_large)           | 7.954           |
+| HTTPClient | gzip (x_large)           | 8.281           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Typhoeus   | sync (large)             | 0.488           |
+| Manticore  | sync (large)             | 0.489           |
+| HTTParty   | sync (large)             | 0.687           |
+| HTTPClient | sync (large)             | 0.906           |
+| RestClient | sync (large)             | 1.071           |
+| Excon      | sync (large)             | 1.424           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | sync (medium)            | 0.351           |
+| Typhoeus   | sync (medium)            | 0.422           |
+| HTTParty   | sync (medium)            | 0.552           |
+| HTTPClient | sync (medium)            | 0.608           |
+| RestClient | sync (medium)            | 0.695           |
+| Excon      | sync (medium)            | 1.324           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | sync (small)             | 0.428           |
+| Typhoeus   | sync (small)             | 0.49            |
+| HTTParty   | sync (small)             | 0.648           |
+| HTTPClient | sync (small)             | 0.668           |
+| RestClient | sync (small)             | 0.7             |
+| Excon      | sync (small)             | 1.417           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | sync (very_large)        | 0.223           |
+| Typhoeus   | sync (very_large)        | 0.359           |
+| HTTParty   | sync (very_large)        | 0.452           |
+| Excon      | sync (very_large)        | 0.621           |
+| HTTPClient | sync (very_large)        | 0.647           |
+| RestClient | sync (very_large)        | 0.836           |
+
+| Framework  | Test                     | Speed (seconds) |
+|------------|--------------------------|-----------------|
+| Manticore  | sync (x_large)           | 1.913           |
+| Excon      | sync (x_large)           | 2.538           |
+| Typhoeus   | sync (x_large)           | 2.644           |
+| HTTParty   | sync (x_large)           | 3.582           |
+| HTTPClient | sync (x_large)           | 4.455           |
+| RestClient | sync (x_large)           | 7.939           |
 ***
-![](//i.imgur.com/kPM0liU.png)
+![](//i.imgur.com/uWug8yQ.png)
 ***
-![](//i.imgur.com/ZLgxAEs.png)
+![](//i.imgur.com/wW7awvc.png)
 ***
-![](//i.imgur.com/Jh7gGmN.png)
+![](//i.imgur.com/HnNn9hm.png)
 ***
-![](//i.imgur.com/nYPyacw.png)
+![](//i.imgur.com/kNZS8II.png)
 ***
-![](//i.imgur.com/wz2GJsy.png)
+![](//i.imgur.com/yxeU6hk.png)
 ***
-![](//i.imgur.com/1bAbxHX.png)
+![](//i.imgur.com/E1gu5l7.png)
 ***
-![](//i.imgur.com/wXl17gK.png)
+![](//i.imgur.com/TV9fK2U.png)
 ***
-![](//i.imgur.com/BWcLJRC.png)
+![](//i.imgur.com/rA1NWdY.png)
 ***
-![](//i.imgur.com/Q1RwOcK.png)
+![](//i.imgur.com/keqUo95.png)
 ***
-![](//i.imgur.com/CFGP4no.png)
+![](//i.imgur.com/tY2Nzm8.png)
 ***
-![](//i.imgur.com/0dRkokU.png)
+![](//i.imgur.com/e0FxIbr.png)
 ***
-![](//i.imgur.com/QR71ubb.png)
+![](//i.imgur.com/a0zHlf7.png)
 ***
-![](//i.imgur.com/oEwhjjq.png)
+![](//i.imgur.com/7T1WwqY.png)
 ***
-![](//i.imgur.com/s3jK6p0.png)
+![](//i.imgur.com/zvwJnPM.png)
 ***
-![](//i.imgur.com/pG8YekG.png)
+![](//i.imgur.com/sEYmAWG.png)
 ***
-![](//i.imgur.com/wlFEZgq.png)
+![](//i.imgur.com/Vmm1eBa.png)
 ***
-![](//i.imgur.com/gCk0kz2.png)
+![](//i.imgur.com/zSfs1mr.png)
 ***
-![](//i.imgur.com/x4fIzI7.png)
+![](//i.imgur.com/MvuXQMT.png)
 ***
-![](//i.imgur.com/nd23gjJ.png)
+![](//i.imgur.com/aWAHiKI.png)
 ***
-![](//i.imgur.com/0K07qhm.png)
+![](//i.imgur.com/xfQv8PT.png)
