@@ -24,6 +24,7 @@ The local server was nginx with uncompressed and pre-compressed files served via
 |------------|--------------------------|-----------------|
 | Manticore  | async_gzip (large)       | 1.558           |
 | Typhoeus   | async_gzip (large)       | 4.928           |
+
 | Framework  | Test                     | Speed (seconds) |
 | Manticore  | async_gzip (medium)      | 0.902           |
 | Typhoeus   | async_gzip (medium)      | 3.525           |
