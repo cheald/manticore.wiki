@@ -1,4 +1,4 @@
-Since Manticore is built on the Apache HTTP Commons components, you can leverage their power to handle unusual needs when making requests. For example, if you wanted to keep a lot of all redirects that Manticore makes per request, you can use it by assigning a `RedirectStratgy` to your client during instantiation.
+Since Manticore is built on the Apache HTTP Commons components, you can leverage their power to handle unusual needs when making requests. For example, if you wanted to keep a log of all redirects that Manticore makes per request, you can use it by assigning a `RedirectStratgy` to your client during instantiation.
 
 First, we'll build our redirect strategy:
 
